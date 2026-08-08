@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Rohit 👋
 
-<!--
-**dhangarrohit8788-alt/dhangarrohit8788-alt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🤖 AIML Student | 💻 Programmer  
+🚀 Passionate about Programming  
+🌱 Open Source Learner
 
-Here are some ideas to get you started:
+## 🛠️ Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- HTML
+- CSS
+- JavaScript
+- Python
+- C
+
+## 🚀 My Portfolio
+
+[Visit My Portfolio](https://dhangarrohit8788-alt.github.io/portfolio/)
+
+## 📌 Projects
+
+### Personal Portfolio
+My personal portfolio website built using HTML and CSS.
+
+---
+
+⭐ Thanks for visiting my profile!
